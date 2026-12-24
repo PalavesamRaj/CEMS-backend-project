@@ -1,0 +1,20 @@
+{
+  "name": "cems-auth-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple Express and PostgreSQL authentication API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
